@@ -10,8 +10,8 @@
 
 ## Basic information
 
-This project is based on ESP8266 modul and a cheap Dehumidifier that can be found on AliExpress!
-Two types of Dehumidifier compatible with this project:</br>
+This project is based on ESP8266 modul and a [cheap dehumidifier](http://s.click.aliexpress.com/e/tGcFLHT6) that can be found on AliExpress!
+The Dehumidifier that compatible with this project:</br>
 
 <a href="http://s.click.aliexpress.com/e/tGcFLHT6">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/Mini-Dehumidifier2.jpg" width="350">
