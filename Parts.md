@@ -8,3 +8,6 @@ These are the parts necessary for this project:
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
 [12V 5A power supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/>
+
+------
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
