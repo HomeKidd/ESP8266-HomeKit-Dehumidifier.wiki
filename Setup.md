@@ -17,13 +17,13 @@ In your iOS device, open Home App and follow normal steps to add a new accessory
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/IMG_6373_small.png" width="700"/> </br></br>
 
 <br/><br/>
-Default  HomeKit code is `021-82-017`.
+Default  HomeKit code is `586-84-417`.
 <br/>
 <br/>
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812b_qrcode.png" width="200"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/dehumidifier_qrcode.png" width="200"> <br/>
 
 <br/>
 
