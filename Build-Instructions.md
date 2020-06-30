@@ -1,5 +1,34 @@
-### SOFTWARE PREPARATION
+# SOFTWARE PREPARATION
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/><br/>
+
+## Windows
+
+**For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!**
+
+**Settings:**
+* Baud rate 115200
+* Flash size 4MB _(megabyte)_ or 32mbit _(megabit)_ _(depending on your module)_
+* Flash Mode DIO _(or QIO, depending on your module)_
+* 0x0000 rboot.bin
+* 0x1000 blank_config.bin
+* 0x2000 ledstrip.bin _(or main.bin)_
+* 40MHz
+
+## MacOS
+
+**For MacOS you can use this [flasher tool](https://github.com/marcelstoer/nodemcu-pyflasher/releases)!**
+
+**Settings:**
+
+* Erase flash - yes
+* Baud rate 115200
+* Flash size 4MB _(megabyte)_ or 32mbit _(megabit)_ _(depending on your module)_
+* Flash Mode DIO _(or QIO, depending on your module)_
+* File: ledstrip.bin _(or main.bin)_
+* 40MHz
+
+## Manually Flash
+
 We have to install esptool.py on our Mac in order to be able to flash our ESP module. To work with esptool.py, you’ll need either Python 2.7, Python 3.4 or a newer Python installation on your system. We recommend using the latest Python version, so go to [Python’s website](https://www.python.org) and install it in your computer.
 
 With Python installed, open a Terminal window and install the latest stable esptool.py release with pip:
@@ -27,12 +56,13 @@ With esptool.py installed on your computer, you can easily flash your ESP8266 bo
 ### Bin Files
 
 
+At first you need to download three bin files: [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin). and [the latest release](https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/releases). The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
 
 #### Mirror links: <br/>
-![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/Homekit-WS2812B-controller?color=yellow&label=Latest%20Release)<br/>
-[rboot.bin](https://github.com/HomeKidd/)<br/>
-[blank_config.bin](https://github.com/HomeKidd/)<br/>
-[ledstrip.bin](https://github.com/HomeKidd/)<br/>
+![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/ESP8266-HomeKit-Dehumidifier?color=yellow&label=Latest%20Release)<br/>
+[rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin)<br/>
+[blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin)<br/>
+[ledstrip.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/releases)<br/>
 <br/>
 <br/>
 
