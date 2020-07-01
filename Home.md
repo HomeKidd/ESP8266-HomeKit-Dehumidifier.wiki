@@ -13,9 +13,7 @@
 This project is based on ESP8266 modul and a [cheap dehumidifier](http://s.click.aliexpress.com/e/tGcFLHT6) that can be found on AliExpress!
 The Dehumidifier that compatible with this project:</br>
 
-<a href="http://s.click.aliexpress.com/e/tGcFLHT6">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/Mini-Dehumidifier2.jpg" width="350">
-</a> </br></br>
+<a href='' target='_blank'><img src=https://ae01.alicdn.com/kf/HTB1gRvxNiLaK1RjSZFxq6ymPFXaz.jpg_350x350.jpg/></a> </br></br>
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/IMG_6373_small.png" width="450"/> </br></br>
 
