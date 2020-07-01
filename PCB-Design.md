@@ -1,3 +1,12 @@
-<a href='http://s.click.aliexpress.com/e/_dYspba6' target='_blank'><img src=https://ae01.alicdn.com/kf/HTB1zFQtc1OSBuNjy0Fdq6zDnVXa6.jpg_140x140.jpg/></a>
-
-<a href='http://s.click.aliexpress.com/e/_dWkM86A' target='_blank'><img src=//ae01.alicdn.com/kf/HTB1FII7av9TBuNjy0Fcq6zeiFXa7.jpg_140x140.jpg/></a>
+[SMD 10x10.5 63V 100uF Capacitor](http://s.click.aliexpress.com/e/_dYspba6)
+[SMD 6x7 6,3V 330uF Capacitor](http://s.click.aliexpress.com/e/_dZZThA6)
+[LM2575S-5.0](http://s.click.aliexpress.com/e/_d7Iv4iq)
+[330uH CRDH74 inductor](http://s.click.aliexpress.com/e/_dWkM86A)
+[1N4007 SOT23-3](http://s.click.aliexpress.com/e/_dUE4Kx8)
+[IRF540NS](http://s.click.aliexpress.com/e/_d6EbZEe)
+[2N3904 SOT23-3](http://s.click.aliexpress.com/e/_dZuTliW)
+[VH3.96-2P](http://s.click.aliexpress.com/e/_dV5WE8A)
+[XH2.54 2P, 4P, 5P](http://s.click.aliexpress.com/e/_dTsI6jk)
+[3MM Red/Green LED](http://s.click.aliexpress.com/e/_d8mrvtc)
+[3mm (height) LED nylon spacer](http://s.click.aliexpress.com/e/_d7JITo2)
+[3mm (height) LED nylon spacer](http://s.click.aliexpress.com/e/_d7JITo2)
