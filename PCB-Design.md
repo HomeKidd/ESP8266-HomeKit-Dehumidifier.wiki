@@ -32,16 +32,19 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
-|  R1  |  10K Ω   |  SMD 0805   |
-|  R2   |  10K Ω   |  SMD 0805   |
-|  R3   |  470 Ω   |  SMD 0805   |
-|  C1   | 100nF   |  SMD 0805   |
-|  C2   |  10uF   |  SMD 0805   |
-|  C3   |  10uF   |  SMD 0805   |
-|  C4   |  16V 1000uF   |  SMD 10x10   |
+|  R1,R2,R3,R7,R9,R10  |  10K Ω   |  SMD 0805   |
+|  R4, R8   |  1K Ω   |  SMD 0805   |
+|  R5,R6   |  56 Ω   |  SMD 0805   |
+|  C1   |  50V 100uF   |  SMD 10x10   |
+|  C2   |  6.3V 330uF   |  SMD 6x7   |
+|  C3   | 100nF   |  SMD 0805   |
+|  C4   |  10uF   |  SMD 0805   |
+|  C5   | 100nF   |  SMD 0805   |
+|  U1   |  LM2575S-5.0   |  TO-263   |
 |  U2   |  AMS1117-3.3   |  SOT223   |
-|  U1   |  SN74AHCT125N   |  SOIC-14   |
-|  F1   |  BLX-A Fuse holder   |  5x20mm   |
+|  D1   |  1N5819   |  SOD123F   |
+|  D2   |  1N4007   |  SOD123F   |
+|  D3   |  1N4007   |  SOD123F   |
 |  DC_IN   |  DC adapter   |  5.5x2.1mm jack   |
 |  Button   |  Tactile Button   |  THT 6x6x14mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
