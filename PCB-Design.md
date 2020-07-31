@@ -40,13 +40,17 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 |  C3   | 100nF   |  SMD 0805   |
 |  C4   |  10uF   |  SMD 0805   |
 |  C5   | 100nF   |  SMD 0805   |
-|  U1   |  LM2575S-5.0   |  TO-263   |
+|  C6   | 1uF   |  SMD 0805   |
+|  U1   |  LM2575S-5.0   |  TO263-5   |
 |  U2   |  AMS1117-3.3   |  SOT223   |
 |  D1   |  1N5819   |  SOD123F   |
 |  D2   |  1N4007   |  SOD123F   |
 |  D3   |  1N4007   |  SOD123F   |
-|  DC_IN   |  DC adapter   |  5.5x2.1mm jack   |
-|  Button   |  Tactile Button   |  THT 6x6x14mm   |
+|  L1   |  330uH   |  CDRH74NP inductor   |
+|  Q1,Q3   |  2N3904   |  SOT23-3   |
+|  Q2,Q4   |  IRF540N   |  TO263-2   |
+|  Button   |  Tactile Button   |  THT 6x6x7mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
-|  LED   |  JST 3 pin female  | WS2812b connector   |
-|  LED   |  KF3.96-3P  | screw terminal   |
+|  Tank   |  3mm LED RED   | 3mm nylon spacer needed   |
+|  Status   |  3mm LED White/Green   | 3mm nylon spacer needed   |
+
