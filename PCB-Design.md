@@ -53,4 +53,7 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  Tank   |  3mm LED RED   | 3mm nylon spacer needed   |
 |  Status   |  3mm LED White/Green   | 3mm nylon spacer needed   |
-
+|  FAN   |  -   | JST-XH2.54-2P |
+|  SHT3X   |  -   | JST-XH2.54-4P |
+|  POWER   |  -   | JST-XH2.54-5P |
+|  TEC   |  -   | VH3.96-2P |
