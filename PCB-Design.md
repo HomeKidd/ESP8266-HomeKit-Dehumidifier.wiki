@@ -1,3 +1,20 @@
+
+## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** 10pcs PCB for 2$ only! ❗️❗️❗️
+
+## Tools
+
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄
+
+
+[Cheap Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
+**You can order the PCB or download the files from [here](https://www.pcbway.com/project/shareproject/ESP8266_HomeKit_Dehumidifier_prototype_PCB.html)!**
+
+### Parts needed
+
 [SMD 10x10.5 63V 100uF Capacitor](http://s.click.aliexpress.com/e/_dYspba6)<br/>
 [SMD 6x7 6,3V 330uF Capacitor](http://s.click.aliexpress.com/e/_dZZThA6)<br/>
 [LM2575S-5.0](http://s.click.aliexpress.com/e/_d7Iv4iq)<br/>
@@ -12,3 +29,21 @@
 [SMD0805 resistors](http://s.click.aliexpress.com/e/_dZFoB6i)<br/>
 [SMD0805 capacitors](http://s.click.aliexpress.com/e/_dSfoawe)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/_d7E7HKS)<br/>
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  470 Ω   |  SMD 0805   |
+|  C1   | 100nF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C4   |  16V 1000uF   |  SMD 10x10   |
+|  U2   |  AMS1117-3.3   |  SOT223   |
+|  U1   |  SN74AHCT125N   |  SOIC-14   |
+|  F1   |  BLX-A Fuse holder   |  5x20mm   |
+|  DC_IN   |  DC adapter   |  5.5x2.1mm jack   |
+|  Button   |  Tactile Button   |  THT 6x6x14mm   |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  LED   |  JST 3 pin female  | WS2812b connector   |
+|  LED   |  KF3.96-3P  | screw terminal   |
